@@ -16,4 +16,18 @@ Test user for Local Heroku Test
 username  : ozptnclipv_1540269499@tfbnw.net , open_ahbuxgm_user@tfbnw.net
 pwd : Test@123
 
+Deployment to Heroku
 
+- Once a PR/branch is merged to master - master gets autodeployed to Heroko
+    url to access the env - https://baby-app.herokuapp.com
+
+-- To deploy a branch follow below steps 
+   - Open https://dashboard.heroku.com/apps/baby-app/deploy/github
+         if you don't have access contact - jsapan4@gmail.com
+   - At the bottom of page (deploy tab)  look for branch dropdown 
+   - Select your branch and deploy (might monitor the logs)
+   - Branch once deployed is accessible by the same URL as above
+   
+      
+
+ 
